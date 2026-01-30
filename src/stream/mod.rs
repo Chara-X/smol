@@ -1,0 +1,25 @@
+//! [smol::stream]
+mod block_on;
+mod empty;
+mod iter;
+mod once;
+mod once_future;
+mod pending;
+mod poll_fn;
+mod repeat;
+mod repeat_with;
+mod stream;
+mod stream_ext;
+mod unfold;
+pub use self::block_on::*;
+pub use self::empty::*;
+pub use self::iter::*;
+pub use self::once::*;
+pub use self::once_future::*;
+pub use self::pending::*;
+pub use self::poll_fn::*;
+pub use self::repeat::*;
+pub use self::repeat_with::*;
+pub use self::stream::*;
+pub use self::stream_ext::*;
+pub use self::unfold::*;

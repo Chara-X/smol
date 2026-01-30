@@ -1,0 +1,31 @@
+[package]
+name = "smol"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+smol = "*"
+pin-project-lite = "*"
+async-task = "*"
+fastrand = "*"
+parking = "*"
+concurrent-queue = "*"
+event-listener = "*"
+piper = "*"
+# async-io = { path = "../../../../.fork/async-io" }
+polling = "*"
+slab = "*"
+
+[lints.rust]
+missing_docs = "deny"
+unsafe_code = "allow"
+unused_variables = "allow"
+
+[lints.clippy]
+new_without_default = "allow"
+len_without_is_empty = "allow"
+missing_safety_doc = "allow"
+module_inception = "allow"
+private_bounds = "allow"
+should_implement_trait = "allow"
+type_complexity = "allow"
